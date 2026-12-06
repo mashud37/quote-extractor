@@ -2,6 +2,8 @@
 
 Pulls the passages you marked in a PDF out as quotes. Runs locally; the only package is PyMuPDF.
 
+![A marked page and the quotes the tool writes from it](docs/how-it-works.png)
+
 It reads four kinds of mark:
 
 - a highlight or underline made with a PDF reader's own tools
